@@ -1,0 +1,47 @@
+*{
+  margin: 0%;
+  padding: 0%;
+  box-sizing: border-box;
+}
+html,body{
+  height: 100%;
+  width: 100%;
+  background-color: black;
+  color: aqua;
+}
+.note{
+  background-color: gray;
+  border-radius: 10px;
+  width: 20%;
+  text-align: center;
+  padding: 10px 5px;
+}
+.note button{
+  padding: 8px 13px;
+  font-size:15px ;
+  margin-top: 5px;
+  border-radius: 5px;
+}
+.notes{
+  display: flex;
+  gap: 30px;
+  padding: 40px;
+  flex-wrap: wrap;
+}
+.form-created{
+  padding: 40px;
+
+}
+.form-created input{
+  padding: 10px 15px;
+  border-radius: 5px;
+  margin-left: 20px;
+  font-size: 20px;
+  color: black;
+}
+.form-created button{
+  padding: 10px 20px;
+  font-size: 20px;
+  border-radius: 5px;
+  margin-left: 100px;
+}
